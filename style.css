@@ -613,7 +613,10 @@ h1 em {
 }
 
 .v2 {
-  background-image: url(logo.jpg);
+  background-image: url("logo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .v3 {
