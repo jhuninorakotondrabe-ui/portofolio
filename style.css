@@ -613,7 +613,7 @@ h1 em {
 }
 
 .v2 {
-  background-image: linear-gradient(160deg, #4a7bd955, transparent), linear-gradient(#152238, #0a0c14)
+  background-image: url(logo.jpg);
 }
 
 .v3 {
